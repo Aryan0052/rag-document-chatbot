@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+vector_store/
+streamlit.out.log
+streamlit.err.log
+*.log
+.pytest_cache/
+pytest-cache-files-*/
+chat_history.sqlite3*
